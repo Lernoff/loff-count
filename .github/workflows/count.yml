@@ -1,0 +1,29 @@
+name: count
+
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: count
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tick.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # A commit every day also keeps GitHub from switching the schedule off.
+      - if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add downloads.csv checked.txt
+          git commit -m "$(date -u +%F)"
+          git push
