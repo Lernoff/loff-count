@@ -49,7 +49,7 @@ def names(first, days):
     for i in range(days):
         d = first + dt.timedelta(i)
         year, week, _ = d.isocalendar()
-        for name in (f'day-{d}', f'week-{year}-{week:02}', f'month-{d:%Y-%m}', f'new-{d:%Y-%m}'):
+        for name in (f'day-{d}', f'week-{year}-{week:02}', f'steady-{year}-{week:02}', f'month-{d:%Y-%m}', f'new-{d:%Y-%m}'):
             out[name] = name.split('-')[1]
     return out
 
