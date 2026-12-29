@@ -1,6 +1,6 @@
 # Счётчик LOFF
 
-Здесь считается, сколько копий [LOFF](https://github.com/Lernoff/loff-tablet) сейчас в работе.
+Здесь считается, сколько копий [LOFF](https://github.com/Lernoff/loff-pill) сейчас в работе.
 
 Раз в день LOFF скачивает отсюда файл в два байта с датой в названии, раз в неделю и раз в месяц ещё по одному,
 а при первом запуске файл `new-…`. Копия, которой больше недели и которая работала хотя бы в три дня из последних
@@ -18,7 +18,7 @@
 
 # LOFF counter
 
-This repository counts how many copies of [LOFF](https://github.com/Lernoff/loff-tablet) are in use.
+This repository counts how many copies of [LOFF](https://github.com/Lernoff/loff-pill) are in use.
 
 Once a day LOFF downloads a file of two bytes named after the date, one more each week and each month, and a `new-…`
 file on its first start. A copy that is more than a week old and was in use on at least three of the last seven days

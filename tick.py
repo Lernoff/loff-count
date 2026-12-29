@@ -16,7 +16,7 @@ import time
 import urllib.error
 import urllib.request
 
-APP = 'Lernoff/loff-tablet'
+APP = 'Lernoff/loff-pill'
 HERE = os.environ.get('GITHUB_REPOSITORY', 'Lernoff/loff-count')
 AHEAD = 45
 LOOK = '--look' in sys.argv
